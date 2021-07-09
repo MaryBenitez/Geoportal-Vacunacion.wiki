@@ -21,3 +21,11 @@ Las personas registradas que previamente han sido vacunadas se muestran en el ma
 La tabla de informacion de personas vacunadas se pueden observar por municipio y cuantas de ellas han sido registradas.
 ![5](https://user-images.githubusercontent.com/37203008/125139703-3ca0fb80-e0ce-11eb-8e0c-456afed6615e.jpeg)
 **Registro de personas vacunadas**
+
+**Barra de navegacion**
+
+![6](https://user-images.githubusercontent.com/37203008/125141268-c0101c00-e0d1-11eb-947a-072907ef5b61.jpeg)
+
+**Zoom en el mapa**
+
+![7](https://user-images.githubusercontent.com/37203008/125141270-c0101c00-e0d1-11eb-8f4d-6c5b4bf7cbb9.jpeg)
