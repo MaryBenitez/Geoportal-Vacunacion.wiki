@@ -24,8 +24,14 @@ La tabla de informacion de personas vacunadas se pueden observar por municipio y
 
 **Barra de navegacion**
 
-![6](https://user-images.githubusercontent.com/37203008/125141268-c0101c00-e0d1-11eb-947a-072907ef5b61.jpeg)
+<div align="center">
+<img src="https://user-images.githubusercontent.com/37203008/125141268-c0101c00-e0d1-11eb-947a-072907ef5b61.jpeg" >
+</div>
 
 **Zoom en el mapa**
 
-![7](https://user-images.githubusercontent.com/37203008/125141270-c0101c00-e0d1-11eb-8f4d-6c5b4bf7cbb9.jpeg)
+<div align="center">
+<img src="https://user-images.githubusercontent.com/37203008/125141270-c0101c00-e0d1-11eb-8f4d-6c5b4bf7cbb9.jpeg" >
+</div>
+
+
