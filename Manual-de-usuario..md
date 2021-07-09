@@ -6,7 +6,7 @@ Se visualiza el mapa de los centros de vacunacion.
 ![1](https://user-images.githubusercontent.com/37203008/125139698-3ad73800-e0ce-11eb-9cc1-b2111a73d3a6.jpeg)
 **Geolocalización de centros de vacunación**
 
-Los centros de vacunacion se observa en los mapas por un pin, al darle click alguno muestra el nombre del centro de vacunacion. 
+Los centros de vacunacion se observa en los mapas por un pin, al darle click algun pin muestra el nombre del centro de vacunacion. 
 ![3](https://user-images.githubusercontent.com/37203008/125139705-3dd22880-e0ce-11eb-9305-e38bae1d39c6.jpeg)
 **Tabla de información de centros de vacunación**
 
@@ -22,14 +22,18 @@ La tabla de informacion de personas vacunadas se pueden observar por municipio y
 ![5](https://user-images.githubusercontent.com/37203008/125139703-3ca0fb80-e0ce-11eb-8e0c-456afed6615e.jpeg)
 **Registro de personas vacunadas**
 
+Registro de personas vacunadas debe llenar los campos: DUI, municipio el cual se encontraba en centro de vacunacion que asistio y la edad. Los datos personales no son mostrados publicamente. Una vez llenado todos los campos, la opcion _guardar_ los almacena en la base de datos.
+
 **Barra de navegacion**
 
+La barra de navegacion permite al usuario moverse entre los mapas de los centros de vacunacion y el mapa del registro de personas vacunadas.
 <div align="center">
 <img src="https://user-images.githubusercontent.com/37203008/125141268-c0101c00-e0d1-11eb-947a-072907ef5b61.jpeg" >
 </div>
 
 **Zoom en el mapa**
 
+El mapa puede ser escalada por medio del botón zoom, permite aumentar la visualización del mapa o alejarlo.
 <div align="center">
 <img src="https://user-images.githubusercontent.com/37203008/125141270-c0101c00-e0d1-11eb-8f4d-6c5b4bf7cbb9.jpeg" >
 </div>
