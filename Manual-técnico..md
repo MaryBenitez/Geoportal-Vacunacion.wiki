@@ -63,6 +63,11 @@ Se utilizó una configuración especial para restringir el acceso a los modulos 
 
 ![ss](https://user-images.githubusercontent.com/29487743/125146594-d0c98d80-e0e3-11eb-9f90-d89db067571c.PNG)
 
+## Tablas Base de Datos
+Nombre de la base: **pruebaspring**
 
+![WhatsApp Image 2021-07-09 at 11 54 08 PM](https://user-images.githubusercontent.com/29487743/125153493-4e57c280-e111-11eb-82b8-36d8433c6d1b.jpeg)
+![WhatsApp Image 2021-07-09 at 11 53 48 PM](https://user-images.githubusercontent.com/29487743/125153494-4e57c280-e111-11eb-8dfe-33259d0b374c.jpeg)
+![WhatsApp Image 2021-07-09 at 11 53 37 PM](https://user-images.githubusercontent.com/29487743/125153495-4e57c280-e111-11eb-986b-2c667ca9e2fd.jpeg)
 
 
